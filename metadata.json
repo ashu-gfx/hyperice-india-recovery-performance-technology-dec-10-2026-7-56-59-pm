@@ -1,0 +1,6 @@
+{
+  "name": "Hyperice India — Recovery & Performance Technology",
+  "description": "Official Hyperice India storefront featuring Hypervolt percussion massagers, Normatec dynamic air compression, Venom heat + vibration wraps, Vyper rollers, and recovery guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
